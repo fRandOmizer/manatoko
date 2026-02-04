@@ -227,6 +227,13 @@
                 <artifactId>jboss-logmanager</artifactId>
                 <version>${version.jboss.logmanager}</version>
             </dependency>
+
+            <!-- Source: https://mvnrepository.com/artifact/org.apache.artemis/artemis-commons -->
+            <dependency>
+                <groupId>org.apache.artemis</groupId>
+                <artifactId>artemis-jakarta-client</artifactId>
+                <version>2.50.0</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 
